@@ -234,7 +234,7 @@ def setup_conan(scripts_dir, venv_python):
     build_run(f'"{venv_conan}" profile detect -f')
 
     build_run(
-        f'"{venv_conan}" remote add --force tensorrt-llm https://edge.urm.nvidia.com/artifactory/api/conan/sw-tensorrt-llm-conan False',
+        f'"{venv_conan}" remote add --force --insecure tensorrt-llm https://edge.urm.nvidia.com/artifactory/api/conan/sw-tensorrt-llm-conan',
         stdout=DEVNULL,
         stderr=DEVNULL)
 
